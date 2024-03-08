@@ -1,7 +1,7 @@
 os dragões são divididos em tipo corporal, que define os atributos corporais, e aparência das escamas, que define os atributos mentais.
 
 tipos corporais:
-Chinês
+Asiático
 Europeu
 Bípede 
 Serpente alada
