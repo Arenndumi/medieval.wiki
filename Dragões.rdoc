@@ -40,6 +40,7 @@ aparência das escamas
 * Branco: solitário, preguiça
 * Roxo: busca compulsiva de emoções
 * Laranja: Mentira Compulsiva
-* Iridescente: festeiros
+* Iridescente: festeiros/baderneiros
 * Cobalto: maníaco por conhecimento
 * Marrom: devorador de sujeira
+* esqueleto: honestidade
