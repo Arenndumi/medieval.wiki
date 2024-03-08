@@ -2,14 +2,21 @@ os dragões são divididos em tipo corporal, que define os atributos corporais, 
 
 tipos corporais:
 Chinês
+
 Europeu
+
 Bípede 
+
 Serpente alada
+
 Quadrúpede
+
 Marinho
 
 aparência das escamas
+
 prata: Gregário, Xenofilia
+
 Ouro: ganancioso, avareza
 cobre: ​​Zueiro
 Zinco: Teimosia
