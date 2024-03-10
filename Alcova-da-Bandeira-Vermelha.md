@@ -7,3 +7,5 @@
 > Justiça local é uma mistura de vista grossa e aplicação severa das leis, basicamente a justiça não pune crimes leves até alguém se incomodar, ai ela será aplicada de forma austera não importando quem seja.
 
 > É proibido matar animais vertebrados na ilha, incluindo os peixes que vivem dentro da bandeira.
+
+> Reza lendas que o local é guardado por deuses e seres de extremo poder, quais ninguém sabe se existem, pois lá é um pequeno recanto de férias para estes seres
