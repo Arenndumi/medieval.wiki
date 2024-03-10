@@ -1,4 +1,4 @@
-	A Alcova da Bandeira Vermelha é um porto seguro para todo tipo de navegadores, desde piratas a soldados. 
+	> A Alcova da Bandeira Vermelha é um porto seguro para todo tipo de navegadores, desde piratas a soldados. 
 
 	Nenhuma força externa pode atuar na ilha sem permissão local, incluindo espiões e forças especiais, o descumprimento dessa regra pode acarear e punição severa para os agentes, mandantes e até mesmo para o país que podem ir desde prisão a ordem de caça das forças armadas do país em questão
 
