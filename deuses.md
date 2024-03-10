@@ -3,4 +3,4 @@
 * Miguel: duas identidades uma como deus da zueria e outra como deus sábio
 * Jessica: deusa das bebidas, da cozinha e das tavernas
 * Julia: Deusa da magia falada e dos navegadores
-* gatuno: deus dos felinos e dos ovos felinos
+* gatuno: deus dos felinos e dos povos felinos
